@@ -355,15 +355,36 @@
     .slots{grid-template-columns:repeat(2,1fr)}
     .gal-grid{grid-template-columns:1fr}
   }
+
+  /* --- Accessibilite : cibles tactiles d'au moins 44px, focus net --- */
+  .filters button{min-height:44px}
+  .slot{min-height:44px}
+  .lb-nav{min-width:56px;min-height:56px}
+  .lb-close{min-width:48px;min-height:48px}
+  .menu-toggle{min-width:44px;min-height:44px}
+  .cal-day{min-height:40px}
+  :focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+  .lightbox :focus-visible{outline-color:#fff}
+  .skip-link{position:absolute;left:-9999px;top:0;z-index:999;background:var(--green);color:#fff;
+    padding:12px 20px;border-radius:0 0 10px 0;font-weight:600;text-decoration:none}
+  .skip-link:focus{left:0}
+  .gal-item{cursor:zoom-in}
+  footer ul li a{display:inline-block;padding:5px 0}
+  .cbox a{display:inline-block;padding:4px 0}
+  .quote a{padding:3px 0;display:inline-block}
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation-duration:.01ms !important;transition-duration:.01ms !important;scroll-behavior:auto !important}
+  }
 </style>
 </head>
 <body>
+<a class="skip-link" href="#accueil">Aller au contenu</a>
 
 <!-- ============ HEADER ============ -->
 <header>
   <div class="wrap nav">
     <a href="#accueil" class="brand">
-      <img src="images/logo.png" alt="Logo Ryh El Yasmine">
+      <img src="images/logo.png" alt="Logo Ryh El Yasmine" width="128" height="128">
       <span class="txt">Ryh El Yasmine<small>Organisation · Décoration</small></span>
     </a>
     <nav class="links" id="navlinks">
@@ -382,7 +403,7 @@
 
 <!-- ============ HERO ============ -->
 <section class="hero" id="accueil" style="padding:0">
-  <div class="hero-bg"><img src="images/hero.jpg" alt="Décoration d'événement Ryh El Yasmine"></div>
+  <div class="hero-bg"><img src="images/hero.jpg" alt="Décoration d'événement Ryh El Yasmine" width="1200" height="1200"></div>
   <div class="wrap hero-inner">
     <span class="eyebrow">Organisation & Décoration d'événements</span>
     <h1>Nous créons, <br>vous vivez <em>l'exception</em></h1>
@@ -445,12 +466,12 @@
       <p>En salle ou chez vous, nous créons l'ambiance qui vous ressemble.</p>
     </div>
     <div class="ev-grid">
-      <div class="ev"><img src="images/mariage-04.jpg" alt="Décoration de mariage"><div class="ev-txt"><h3>Mariage</h3><p>Arches fleuries, tables d'honneur et mise en scène de rêve</p></div></div>
-      <div class="ev"><img src="images/fiancailles-01.jpg" alt="Décoration de fiançailles"><div class="ev-txt"><h3>Fiançailles</h3><p>Une ambiance romantique et raffinée pour votre engagement</p></div></div>
-      <div class="ev"><img src="images/sbou3-01.jpg" alt="Décoration sbou3"><div class="ev-txt"><h3>Sbou3 & Naissance</h3><p>Accueillez bébé dans un décor doux et lumineux</p></div></div>
-      <div class="ev"><img src="images/tradition-01.jpg" alt="Décoration circoncision"><div class="ev-txt"><h3>Circoncision</h3><p>Une fête familiale chaleureuse et traditionnelle</p></div></div>
-      <div class="ev"><img src="images/salle-01.jpg" alt="Décoration anniversaire"><div class="ev-txt"><h3>Anniversaire</h3><p>Petits et grands, une fête festive et inoubliable</p></div></div>
-      <div class="ev"><img src="images/mariage-06.jpg" alt="Événements professionnels"><div class="ev-txt"><h3>Événements pro</h3><p>Conférences et réceptions d'entreprise haut de gamme</p></div></div>
+      <div class="ev"><img src="images/mariage-04.jpg" alt="Décoration de mariage" width="1200" height="1200"><div class="ev-txt"><h3>Mariage</h3><p>Arches fleuries, tables d'honneur et mise en scène de rêve</p></div></div>
+      <div class="ev"><img src="images/fiancailles-01.jpg" alt="Décoration de fiançailles" width="1200" height="1200"><div class="ev-txt"><h3>Fiançailles</h3><p>Une ambiance romantique et raffinée pour votre engagement</p></div></div>
+      <div class="ev"><img src="images/sbou3-01.jpg" alt="Décoration sbou3" width="1200" height="1200"><div class="ev-txt"><h3>Sbou3 & Naissance</h3><p>Accueillez bébé dans un décor doux et lumineux</p></div></div>
+      <div class="ev"><img src="images/tradition-01.jpg" alt="Décoration circoncision" width="1200" height="1200"><div class="ev-txt"><h3>Circoncision</h3><p>Une fête familiale chaleureuse et traditionnelle</p></div></div>
+      <div class="ev"><img src="images/salle-01.jpg" alt="Décoration anniversaire" width="1200" height="1200"><div class="ev-txt"><h3>Anniversaire</h3><p>Petits et grands, une fête festive et inoubliable</p></div></div>
+      <div class="ev"><img src="images/mariage-06.jpg" alt="Événements professionnels" width="1200" height="1200"><div class="ev-txt"><h3>Événements pro</h3><p>Conférences et réceptions d'entreprise haut de gamme</p></div></div>
     </div>
   </div>
 </section>
@@ -459,8 +480,8 @@
 <section class="about" id="apropos">
   <div class="wrap about-grid">
     <div class="about-visual">
-      <div class="main"><img src="images/about.jpg" alt="Réalisation Ryh El Yasmine"></div>
-      <img class="seal" src="images/logo.png" alt="Sceau Ryh El Yasmine">
+      <div class="main"><img src="images/about.jpg" alt="Réalisation Ryh El Yasmine" width="1200" height="1200"></div>
+      <img class="seal" src="images/logo.png" alt="Sceau Ryh El Yasmine" width="128" height="128">
     </div>
     <div class="about-text">
       <span class="eyebrow">Bienvenue</span>
@@ -490,7 +511,7 @@
         Du 1<sup>er</sup> au 7 juin 2026
       </div>
     </div>
-    <div class="salon-img"><img src="images/affiche-salon.jpg" alt="Affiche Salon du Mariage et de la Naissance"></div>
+    <div class="salon-img"><img src="images/affiche-salon.jpg" alt="Affiche Salon du Mariage et de la Naissance" width="1200" height="1200"></div>
   </div>
 </section>
 
@@ -513,34 +534,34 @@
       <button data-f="detail">Art de la table</button>
     </div>
     <div class="gal-grid" id="galGrid">
-      <div class="gal-item" data-c="mariage"><img src="images/mariage-01.jpg" alt="Décoration de mariage" loading="lazy"><span class="lbl">Mariage</span></div>
-      <div class="gal-item" data-c="mariage"><img src="images/mariage-02.jpg" alt="Table de mariage" loading="lazy"><span class="lbl">Table d'honneur</span></div>
-      <div class="gal-item" data-c="mariage"><img src="images/mariage-03.jpg" alt="Décor de mariage" loading="lazy"><span class="lbl">Scénographie</span></div>
-      <div class="gal-item" data-c="mariage"><img src="images/mariage-04.jpg" alt="Arche Together Forever" loading="lazy"><span class="lbl">Arche lumineuse</span></div>
-      <div class="gal-item" data-c="mariage"><img src="images/mariage-05.jpg" alt="Décor néon mariage" loading="lazy"><span class="lbl">Together Forever</span></div>
-      <div class="gal-item" data-c="mariage"><img src="images/mariage-06.jpg" alt="Salle de réception" loading="lazy"><span class="lbl">Réception</span></div>
-      <div class="gal-item" data-c="jardin"><img src="images/jardin-01.jpg" alt="Cérémonie en jardin" loading="lazy"><span class="lbl">Allée d'honneur</span></div>
-      <div class="gal-item" data-c="jardin"><img src="images/jardin-02.jpg" alt="Réception en plein air" loading="lazy"><span class="lbl">Plein air</span></div>
-      <div class="gal-item" data-c="jardin"><img src="images/jardin-03.jpg" alt="Jardin décoré" loading="lazy"><span class="lbl">Jardin</span></div>
-      <div class="gal-item" data-c="jardin"><img src="images/jardin-04.jpg" alt="Tables en jardin" loading="lazy"><span class="lbl">Réception jardin</span></div>
-      <div class="gal-item" data-c="fiancailles"><img src="images/fiancailles-01.jpg" alt="Décor de fiançailles" loading="lazy"><span class="lbl">Fiançailles</span></div>
-      <div class="gal-item" data-c="fiancailles"><img src="images/fiancailles-02.jpg" alt="Ballons roses" loading="lazy"><span class="lbl">Déco ballons</span></div>
-      <div class="gal-item" data-c="fiancailles"><img src="images/fiancailles-03.jpg" alt="Salle rose" loading="lazy"><span class="lbl">Ambiance rose</span></div>
-      <div class="gal-item" data-c="fiancailles"><img src="images/fiancailles-04.jpg" alt="Tables décorées" loading="lazy"><span class="lbl">Tables d'invités</span></div>
-      <div class="gal-item" data-c="sbou3"><img src="images/sbou3-01.jpg" alt="Décor Oh Baby" loading="lazy"><span class="lbl">Sbou3 · Oh Baby</span></div>
-      <div class="gal-item" data-c="sbou3"><img src="images/sbou3-02.jpg" alt="Estrade décorée" loading="lazy"><span class="lbl">Estrade d'honneur</span></div>
-      <div class="gal-item" data-c="sbou3"><img src="images/sbou3-03.jpg" alt="Décor de naissance" loading="lazy"><span class="lbl">Naissance</span></div>
-      <div class="gal-item" data-c="tradition"><img src="images/tradition-01.jpg" alt="Salon traditionnel" loading="lazy"><span class="lbl">Salon traditionnel</span></div>
-      <div class="gal-item" data-c="tradition"><img src="images/tradition-02.jpg" alt="Décor traditionnel" loading="lazy"><span class="lbl">Décor d'apparat</span></div>
-      <div class="gal-item" data-c="tradition"><img src="images/tradition-03.jpg" alt="Ambiance verte" loading="lazy"><span class="lbl">Ambiance verte</span></div>
-      <div class="gal-item" data-c="tradition"><img src="images/tradition-04.jpg" alt="Art de la table doré" loading="lazy"><span class="lbl">Service doré</span></div>
-      <div class="gal-item" data-c="salle"><img src="images/salle-01.jpg" alt="Salle décorée" loading="lazy"><span class="lbl">En salle</span></div>
-      <div class="gal-item" data-c="salle"><img src="images/salle-02.jpg" alt="Salle moderne" loading="lazy"><span class="lbl">Salle moderne</span></div>
-      <div class="gal-item" data-c="salle"><img src="images/salle-03.jpg" alt="Grande tablée" loading="lazy"><span class="lbl">Grande tablée</span></div>
-      <div class="gal-item" data-c="detail"><img src="images/detail-01.jpg" alt="Détail floral" loading="lazy"><span class="lbl">Détail floral</span></div>
-      <div class="gal-item" data-c="detail"><img src="images/detail-02.jpg" alt="Art de la table" loading="lazy"><span class="lbl">Art de la table</span></div>
-      <div class="gal-item" data-c="detail"><img src="images/detail-03.jpg" alt="Dressage de table" loading="lazy"><span class="lbl">Dressage</span></div>
-      <div class="gal-item" data-c="detail"><img src="images/detail-04.jpg" alt="Chandeliers dorés" loading="lazy"><span class="lbl">Chandeliers</span></div>
+      <div class="gal-item" data-c="mariage" tabindex="0" role="button" aria-label="Agrandir : Décoration de mariage"><img src="images/v/mariage-01.webp" data-full="images/mariage-01.jpg" alt="Décoration de mariage" loading="lazy" width="600" height="600" decoding="async"><span class="lbl">Mariage</span></div>
+      <div class="gal-item" data-c="mariage" tabindex="0" role="button" aria-label="Agrandir : Table de mariage"><img src="images/v/mariage-02.webp" data-full="images/mariage-02.jpg" alt="Table de mariage" loading="lazy" width="600" height="600" decoding="async"><span class="lbl">Table d'honneur</span></div>
+      <div class="gal-item" data-c="mariage" tabindex="0" role="button" aria-label="Agrandir : Décor de mariage"><img src="images/v/mariage-03.webp" data-full="images/mariage-03.jpg" alt="Décor de mariage" loading="lazy" width="600" height="600" decoding="async"><span class="lbl">Scénographie</span></div>
+      <div class="gal-item" data-c="mariage" tabindex="0" role="button" aria-label="Agrandir : Arche Together Forever"><img src="images/v/mariage-04.webp" data-full="images/mariage-04.jpg" alt="Arche Together Forever" loading="lazy" width="600" height="600" decoding="async"><span class="lbl">Arche lumineuse</span></div>
+      <div class="gal-item" data-c="mariage" tabindex="0" role="button" aria-label="Agrandir : Décor néon mariage"><img src="images/v/mariage-05.webp" data-full="images/mariage-05.jpg" alt="Décor néon mariage" loading="lazy" width="600" height="600" decoding="async"><span class="lbl">Together Forever</span></div>
+      <div class="gal-item" data-c="mariage" tabindex="0" role="button" aria-label="Agrandir : Salle de réception"><img src="images/v/mariage-06.webp" data-full="images/mariage-06.jpg" alt="Salle de réception" loading="lazy" width="600" height="600" decoding="async"><span class="lbl">Réception</span></div>
+      <div class="gal-item" data-c="jardin" tabindex="0" role="button" aria-label="Agrandir : Cérémonie en jardin"><img src="images/v/jardin-01.webp" data-full="images/jardin-01.jpg" alt="Cérémonie en jardin" loading="lazy" width="600" height="600" decoding="async"><span class="lbl">Allée d'honneur</span></div>
+      <div class="gal-item" data-c="jardin" tabindex="0" role="button" aria-label="Agrandir : Réception en plein air"><img src="images/v/jardin-02.webp" data-full="images/jardin-02.jpg" alt="Réception en plein air" loading="lazy" width="600" height="600" decoding="async"><span class="lbl">Plein air</span></div>
+      <div class="gal-item" data-c="jardin" tabindex="0" role="button" aria-label="Agrandir : Jardin décoré"><img src="images/v/jardin-03.webp" data-full="images/jardin-03.jpg" alt="Jardin décoré" loading="lazy" width="600" height="600" decoding="async"><span class="lbl">Jardin</span></div>
+      <div class="gal-item" data-c="jardin" tabindex="0" role="button" aria-label="Agrandir : Tables en jardin"><img src="images/v/jardin-04.webp" data-full="images/jardin-04.jpg" alt="Tables en jardin" loading="lazy" width="600" height="600" decoding="async"><span class="lbl">Réception jardin</span></div>
+      <div class="gal-item" data-c="fiancailles" tabindex="0" role="button" aria-label="Agrandir : Décor de fiançailles"><img src="images/v/fiancailles-01.webp" data-full="images/fiancailles-01.jpg" alt="Décor de fiançailles" loading="lazy" width="600" height="600" decoding="async"><span class="lbl">Fiançailles</span></div>
+      <div class="gal-item" data-c="fiancailles" tabindex="0" role="button" aria-label="Agrandir : Ballons roses"><img src="images/v/fiancailles-02.webp" data-full="images/fiancailles-02.jpg" alt="Ballons roses" loading="lazy" width="600" height="600" decoding="async"><span class="lbl">Déco ballons</span></div>
+      <div class="gal-item" data-c="fiancailles" tabindex="0" role="button" aria-label="Agrandir : Salle rose"><img src="images/v/fiancailles-03.webp" data-full="images/fiancailles-03.jpg" alt="Salle rose" loading="lazy" width="600" height="600" decoding="async"><span class="lbl">Ambiance rose</span></div>
+      <div class="gal-item" data-c="fiancailles" tabindex="0" role="button" aria-label="Agrandir : Tables décorées"><img src="images/v/fiancailles-04.webp" data-full="images/fiancailles-04.jpg" alt="Tables décorées" loading="lazy" width="600" height="600" decoding="async"><span class="lbl">Tables d'invités</span></div>
+      <div class="gal-item" data-c="sbou3" tabindex="0" role="button" aria-label="Agrandir : Décor Oh Baby"><img src="images/v/sbou3-01.webp" data-full="images/sbou3-01.jpg" alt="Décor Oh Baby" loading="lazy" width="600" height="600" decoding="async"><span class="lbl">Sbou3 · Oh Baby</span></div>
+      <div class="gal-item" data-c="sbou3" tabindex="0" role="button" aria-label="Agrandir : Estrade décorée"><img src="images/v/sbou3-02.webp" data-full="images/sbou3-02.jpg" alt="Estrade décorée" loading="lazy" width="600" height="600" decoding="async"><span class="lbl">Estrade d'honneur</span></div>
+      <div class="gal-item" data-c="sbou3" tabindex="0" role="button" aria-label="Agrandir : Décor de naissance"><img src="images/v/sbou3-03.webp" data-full="images/sbou3-03.jpg" alt="Décor de naissance" loading="lazy" width="600" height="600" decoding="async"><span class="lbl">Naissance</span></div>
+      <div class="gal-item" data-c="tradition" tabindex="0" role="button" aria-label="Agrandir : Salon traditionnel"><img src="images/v/tradition-01.webp" data-full="images/tradition-01.jpg" alt="Salon traditionnel" loading="lazy" width="600" height="600" decoding="async"><span class="lbl">Salon traditionnel</span></div>
+      <div class="gal-item" data-c="tradition" tabindex="0" role="button" aria-label="Agrandir : Décor traditionnel"><img src="images/v/tradition-02.webp" data-full="images/tradition-02.jpg" alt="Décor traditionnel" loading="lazy" width="600" height="600" decoding="async"><span class="lbl">Décor d'apparat</span></div>
+      <div class="gal-item" data-c="tradition" tabindex="0" role="button" aria-label="Agrandir : Ambiance verte"><img src="images/v/tradition-03.webp" data-full="images/tradition-03.jpg" alt="Ambiance verte" loading="lazy" width="600" height="600" decoding="async"><span class="lbl">Ambiance verte</span></div>
+      <div class="gal-item" data-c="tradition" tabindex="0" role="button" aria-label="Agrandir : Art de la table doré"><img src="images/v/tradition-04.webp" data-full="images/tradition-04.jpg" alt="Art de la table doré" loading="lazy" width="600" height="600" decoding="async"><span class="lbl">Service doré</span></div>
+      <div class="gal-item" data-c="salle" tabindex="0" role="button" aria-label="Agrandir : Salle décorée"><img src="images/v/salle-01.webp" data-full="images/salle-01.jpg" alt="Salle décorée" loading="lazy" width="600" height="600" decoding="async"><span class="lbl">En salle</span></div>
+      <div class="gal-item" data-c="salle" tabindex="0" role="button" aria-label="Agrandir : Salle moderne"><img src="images/v/salle-02.webp" data-full="images/salle-02.jpg" alt="Salle moderne" loading="lazy" width="600" height="600" decoding="async"><span class="lbl">Salle moderne</span></div>
+      <div class="gal-item" data-c="salle" tabindex="0" role="button" aria-label="Agrandir : Grande tablée"><img src="images/v/salle-03.webp" data-full="images/salle-03.jpg" alt="Grande tablée" loading="lazy" width="600" height="600" decoding="async"><span class="lbl">Grande tablée</span></div>
+      <div class="gal-item" data-c="detail" tabindex="0" role="button" aria-label="Agrandir : Détail floral"><img src="images/v/detail-01.webp" data-full="images/detail-01.jpg" alt="Détail floral" loading="lazy" width="600" height="600" decoding="async"><span class="lbl">Détail floral</span></div>
+      <div class="gal-item" data-c="detail" tabindex="0" role="button" aria-label="Agrandir : Art de la table"><img src="images/v/detail-02.webp" data-full="images/detail-02.jpg" alt="Art de la table" loading="lazy" width="600" height="600" decoding="async"><span class="lbl">Art de la table</span></div>
+      <div class="gal-item" data-c="detail" tabindex="0" role="button" aria-label="Agrandir : Dressage de table"><img src="images/v/detail-03.webp" data-full="images/detail-03.jpg" alt="Dressage de table" loading="lazy" width="600" height="600" decoding="async"><span class="lbl">Dressage</span></div>
+      <div class="gal-item" data-c="detail" tabindex="0" role="button" aria-label="Agrandir : Chandeliers dorés"><img src="images/v/detail-04.webp" data-full="images/detail-04.jpg" alt="Chandeliers dorés" loading="lazy" width="600" height="600" decoding="async"><span class="lbl">Chandeliers</span></div>
     </div>
     <p style="text-align:center;margin-top:30px;color:var(--muted);font-size:.9rem">
       Retrouvez toutes nos photos sur <a href="https://www.facebook.com/ryhelyasmine1/" target="_blank" rel="noopener" style="color:var(--green);text-decoration:underline;font-weight:600">notre page Facebook</a>.
@@ -605,12 +626,12 @@
       </div>
 
       <!-- Formulaire -->
-      <div class="panel">
+      <form class="panel" id="rdvForm" novalidate>
         <h3>3. Vos informations</h3>
         <p class="hint">Nous vous répondons au plus vite sur WhatsApp.</p>
         <div class="row2">
-          <div class="fld"><label for="f_nom">Nom complet</label><input id="f_nom" type="text" placeholder="Votre nom" required></div>
-          <div class="fld"><label for="f_tel">Téléphone</label><input id="f_tel" type="tel" placeholder="0X XX XX XX XX"></div>
+          <div class="fld"><label for="f_nom">Nom complet</label><input id="f_nom" type="text" placeholder="Votre nom" autocomplete="name" required></div>
+          <div class="fld"><label for="f_tel">Téléphone</label><input id="f_tel" type="tel" placeholder="0X XX XX XX XX" autocomplete="tel" inputmode="tel" pattern="[0-9+\s().-]{9,20}" title="Indiquez un numéro valide, par exemple 0549 09 86 48"></div>
         </div>
         <div class="row2">
           <div class="fld"><label for="f_type">Type d'événement</label>
@@ -630,14 +651,14 @@
         </div>
         <div class="fld"><label for="f_msg">Votre message</label><textarea id="f_msg" placeholder="Décrivez vos envies, votre thème, votre budget…"></textarea></div>
 
-        <div class="recap" id="recap"></div>
+        <div class="recap" id="recap" role="status" aria-live="polite"></div>
 
-        <button class="btn wa" id="waBtn" type="button">
+        <button class="btn wa" id="waBtn" type="submit">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.1-.7.2-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5 0-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.2-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.4 1.3 4.9L2 22l5.3-1.4c1.4.8 3 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg>
           Envoyer ma demande sur WhatsApp
         </button>
         <p class="book-note">Le message s'ouvre pré-rempli dans WhatsApp — il ne part qu'après votre validation.</p>
-      </div>
+      </form>
     </div>
   </div>
 </section>
@@ -709,7 +730,7 @@
     <div class="foot-grid">
       <div>
         <div class="foot-brand">
-          <img src="images/logo.png" alt="Logo Ryh El Yasmine">
+          <img src="images/logo.png" alt="Logo Ryh El Yasmine" width="128" height="128">
           <span class="txt">Ryh El Yasmine<small>Organisation · Décoration</small></span>
         </div>
         <p>Organisateur et décorateur de lieux d'événement, en salle ou chez soi. Nous créons, vous vivez l'exception.</p>
@@ -758,7 +779,7 @@
 </a>
 
 <!-- Lightbox -->
-<div class="lightbox" id="lightbox">
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visionneuse de photos">
   <button class="lb-btn lb-close" id="lbClose" aria-label="Fermer">&times;</button>
   <button class="lb-btn lb-nav lb-prev" id="lbPrev" aria-label="Précédent">&#8249;</button>
   <img id="lbImg" alt="">
@@ -791,21 +812,51 @@ document.getElementById('filters').addEventListener('click', e => {
 (function(){
   const lb = document.getElementById('lightbox'), lbImg = document.getElementById('lbImg');
   let idx = 0;
-  const visible = () => Array.from(document.querySelectorAll('#galGrid .gal-item:not(.hide) img'));
-  function show(i){ const v = visible(); if(!v.length) return; idx = (i + v.length) % v.length; lbImg.src = v[idx].src; lbImg.alt = v[idx].alt; }
-  document.getElementById('galGrid').addEventListener('click', e => {
-    const img = e.target.closest('img'); if(!img) return;
-    show(visible().indexOf(img)); lb.classList.add('open');
+  let lastFocus = null;
+  const visible = () => Array.from(document.querySelectorAll('#galGrid .gal-item:not(.hide)'));
+  function show(i){
+    const v = visible(); if(!v.length) return;
+    idx = (i + v.length) % v.length;
+    const img = v[idx].querySelector('img');
+    lbImg.src = img.dataset.full || img.src;   // plein format dans la visionneuse
+    lbImg.alt = img.alt;
+  }
+  function open(i){
+    lastFocus = document.activeElement;
+    show(i); lb.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    document.getElementById('lbClose').focus();
+  }
+  function close(){
+    lb.classList.remove('open');
+    document.body.style.overflow = '';
+    if(lastFocus) lastFocus.focus();
+  }
+  const grid = document.getElementById('galGrid');
+  grid.addEventListener('click', e => {
+    const it = e.target.closest('.gal-item'); if(!it) return;
+    open(visible().indexOf(it));
   });
-  document.getElementById('lbClose').onclick = () => lb.classList.remove('open');
+  grid.addEventListener('keydown', e => {
+    if(e.key !== 'Enter' && e.key !== ' ') return;
+    const it = e.target.closest('.gal-item'); if(!it) return;
+    e.preventDefault(); open(visible().indexOf(it));
+  });
+  document.getElementById('lbClose').onclick = close;
   document.getElementById('lbNext').onclick = e => { e.stopPropagation(); show(idx+1); };
   document.getElementById('lbPrev').onclick = e => { e.stopPropagation(); show(idx-1); };
-  lb.addEventListener('click', e => { if(e.target === lb) lb.classList.remove('open'); });
+  lb.addEventListener('click', e => { if(e.target === lb) close(); });
   document.addEventListener('keydown', e => {
     if(!lb.classList.contains('open')) return;
-    if(e.key === 'Escape') lb.classList.remove('open');
+    if(e.key === 'Escape') close();
     if(e.key === 'ArrowRight') show(idx+1);
     if(e.key === 'ArrowLeft') show(idx-1);
+    if(e.key === 'Tab'){                      // garde le focus dans la visionneuse
+      const f = lb.querySelectorAll('button');
+      const first = f[0], last = f[f.length-1];
+      if(e.shiftKey && document.activeElement === first){ e.preventDefault(); last.focus(); }
+      else if(!e.shiftKey && document.activeElement === last){ e.preventDefault(); first.focus(); }
+    }
   });
 })();
 
@@ -875,10 +926,15 @@ document.getElementById('filters').addEventListener('click', e => {
   draw();
 
   /* --- Envoi WhatsApp --- */
-  document.getElementById('waBtn').onclick = () => {
+  document.getElementById('rdvForm').addEventListener('submit', e => {
+    e.preventDefault();
     const nom  = document.getElementById('f_nom').value.trim();
     if(!nom){ alert('Merci d\'indiquer votre nom.'); document.getElementById('f_nom').focus(); return; }
     if(!selDate){ alert('Merci de choisir une date de rendez-vous dans le calendrier.'); return; }
+    const telEl = document.getElementById('f_tel');
+    if(telEl.value.trim() && !/^[0-9+\s().-]{9,20}$/.test(telEl.value.trim())){
+      alert('Le numéro de téléphone ne semble pas valide.'); telEl.focus(); return;
+    }
 
     const tel   = document.getElementById('f_tel').value.trim();
     const type  = document.getElementById('f_type').value;
@@ -903,7 +959,7 @@ document.getElementById('filters').addEventListener('click', e => {
     t += "\nMerci !";
 
     window.open("https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(t), "_blank");
-  };
+  });
 })();
 </script>
 </body>
